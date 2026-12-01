@@ -1,0 +1,20 @@
+{
+  "name": "alembic",
+  "package": "alembic",
+  "version": "1.0.0",
+  "title": "مكتبة alembic — ترحيل قواعد البيانات للغة APL",
+  "description": "ترحيل قواعد البيانات. كلمات عربية للغة APL تلف حزمة alembic.",
+  "entry": "alembic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alembic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alembic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alembic"
+}
